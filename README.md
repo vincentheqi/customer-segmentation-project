@@ -2,7 +2,7 @@
 
 [![R](https://img.shields.io/badge/R-4.6.1-276DC3?logo=r&logoColor=white)](https://www.r-project.org/) [![Quarto](https://img.shields.io/badge/Quarto-report-75AADB?logo=quarto&logoColor=white)](https://quarto.org/) [![Data](https://img.shields.io/badge/data-dunnhumby%20Complete%20Journey-orange)](https://cran.r-project.org/package=completejourney) [![Methods](https://img.shields.io/badge/methods-PCA%20%7C%20k--means%20%7C%20logistic%20regression-6f42c1)](#approach) [![Report](https://img.shields.io/badge/report-live-brightgreen)](https://vincentheqi.github.io/customer-segmentation-project/)
 
-**MATH 167R — Project 3** · Zhanxiang (Joe) He · San José State University
+**MATH 167R — Project 3** · Zhanxiang He · San José State University
 
 ### 📊 [Read the full report →](https://vincentheqi.github.io/customer-segmentation-project/)
 
@@ -21,7 +21,7 @@ A retail company wants to spend a **\$1,000,000** marketing budget more intellig
 ![Business segments: k-means clusters plus a spending-trend rule](output/figures/segments_pca.png)
 
 | Segment | Customers | Median spend (Jan–Sep) | Share of revenue | Returned Oct–Dec |
-|----|---:|---:|---:|---:|
+|---------------|--------------:|--------------:|--------------:|--------------:|
 | **Loyal high-value core** | 1,153 (47%) | \$1,836 | 83% | 99.5% |
 | **Steady mid-value regulars** | 702 (29%) | \$489 | 12% | 96.9% |
 | **Fading mid-value regulars** | 212 (9%) | \$475 | 4% | 90.6% |
@@ -46,7 +46,7 @@ Recency is the strongest predictor: doubling the days since the last visit cuts 
 ![Budget compared with each segment's size, value, and risk](output/figures/budget_shares.png)
 
 | Segment | Strategy | Allocation | Share |
-|----|----|---:|---:|
+|------------------|------------------|-----------------:|-----------------:|
 | Loyal high-value core | **Protect**: recognition and personalized offers, no blanket discounts | \$320,000 | 32% |
 | Steady mid-value regulars | **Grow**: cross-sell and frequency incentives | \$380,000 | 38% |
 | Fading mid-value regulars | **Win back**: triggered reactivation offers | \$220,000 | 22% |
@@ -56,10 +56,10 @@ The group most likely to return does **not** get the most money: the loyal core 
 
 ------------------------------------------------------------------------
 
-## Approach {#approach}
+## Approach
 
 | Step | What it does | Script |
-|----|----|----|
+|------------------------|------------------------|------------------------|
 | 1 | Import full transactions; split Jan 1–Sep 30 (features) / Oct 1–Dec 31 (holdout); define `retained` | [`R/01_import.R`](R/01_import.R) |
 | 2 | One row per household: RFM, basket size, discounts, product breadth, department mix, spending trend | [`R/02_features.R`](R/02_features.R) |
 | 3 | PCA on 15 log-transformed, standardized behavior variables | [`R/03_pca.R`](R/03_pca.R) |

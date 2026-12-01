@@ -1,7 +1,7 @@
 ---
 title: "Customer Segmentation, Retention Modeling, and Marketing Allocation"
 subtitle: "MATH 167R — Project 3 · dunnhumby Complete Journey"
-author: "Zhanxiang (Joe) He"
+author: "Zhanxiang He"
 date: today
 format:
   html:
